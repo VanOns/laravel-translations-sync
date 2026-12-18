@@ -1,4 +1,4 @@
-<p align="center"><img src="art/social-card.png" alt="Social card of Laravel Translations Sync"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/VanOns/laravel-translations-sync/main/art/social-card.png" alt="Social card of Laravel Translations Sync"></p>
 
 # Laravel Translations Sync
 
@@ -27,7 +27,7 @@ Then, publish the configuration file:
 php artisan vendor:publish --tag="translations-sync-config"
 ```
 
-Next, follow the [configuration steps](docs/installation.md#configuration) to set up the configuration file and providers.
+Next, follow the [configuration steps](https://github.com/VanOns/laravel-translations-sync/blob/main/docs/installation.md#configuration) to set up the configuration file and providers.
 
 ### Usage
 
@@ -39,11 +39,11 @@ php artisan lang:sync
 
 ## Documentation
 
-Please see the [documentation](docs) for detailed information about installation and usage.
+Please see the [documentation](https://github.com/VanOns/laravel-translations-sync/tree/main/docs) for detailed information about installation and usage.
 
 ## Contributing
 
-Please see [Contributing](CONTRIBUTING.md) for more information about how you can contribute.
+Please see [Contributing](https://github.com/VanOns/laravel-translations-sync/blob/main/CONTRIBUTING.md) for more information about how you can contribute.
 
 ## Testing
 
@@ -53,25 +53,25 @@ composer test
 
 ## Changelog
 
-Please see [Changelog](CHANGELOG.md) for more information about what has changed recently.
+Please see [Changelog](https://github.com/VanOns/laravel-translations-sync/blob/main/CHANGELOG.md) for more information about what has changed recently.
 
 ## Upgrading
 
-Please see [Upgrading](UPGRADING.md) for more information about how to upgrade.
+Please see [Upgrading](https://github.com/VanOns/laravel-translations-sync/blob/main/UPGRADING.md) for more information about how to upgrade.
 
 ## Security
 
-Please see [Security](SECURITY.md) for more information about how we deal with security.
+Please see [Security](https://github.com/VanOns/laravel-translations-sync/blob/main/SECURITY.md) for more information about how we deal with security.
 
 ## Credits
 
 We would like to thank the following contributors for their contributions to this project:
 
-- [All contributors](../../contributors)
+- [All contributors](https://github.com/VanOns/laravel-translations-sync/graphs/contributors)
 
 ## License
 
-The scripts and documentation in this project are released under the [MIT License](LICENSE.md).
+The scripts and documentation in this project are released under the [MIT License](https://github.com/VanOns/laravel-translations-sync/blob/main/LICENSE.md).
 
 ---
 
